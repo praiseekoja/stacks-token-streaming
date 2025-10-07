@@ -1,0 +1,4 @@
+create errors
+create variable
+create map
+create a new stream
